@@ -118,6 +118,69 @@
 
   <style>
 
+    /* ---------- 제품별 페이지 연결용 ---------- */
+    .nav-links {
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-link.active {
+      background: var(--surface-alt);
+      color: var(--ink);
+      box-shadow: inset 0 -2px 0 var(--amber);
+    }
+
+    .detail-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      margin-top: auto;
+      padding: 7px 12px;
+      border-radius: 10px;
+      background: var(--amber-soft);
+      color: var(--amber-ink);
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .detail-link:hover {
+      filter: brightness(0.97);
+    }
+
+    .section-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--amber);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .section-more:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 719px) {
+      .nav-link {
+        font-size: 0.78rem;
+        padding: 6px 8px;
+      }
+
+      .nav-cta {
+        padding: 6px 9px;
+      }
+    }
+
     :root {
       --bg: #f6f7f9;
       --surface: #ffffff;
@@ -1473,5 +1536,24 @@
       대표 엄성은 · 사업자등록번호 504-31-41962 · 전화 053-604-4300 · zippo1225@naver.com
     </div>
   </footer>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.view-switch').forEach((wrap) => {
+        const figure = wrap.closest('.figure');
+        const img = figure.querySelector('img');
+        if (!img || !img.dataset.int) return;
+        const btns = wrap.querySelectorAll('.view-btn');
+        btns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const view = btn.dataset.view;
+            btns.forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+            img.src = view === 'int' ? img.dataset.int : img.dataset.ext;
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
