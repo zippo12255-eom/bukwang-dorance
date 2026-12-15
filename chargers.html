@@ -1324,37 +1324,49 @@
           </div>
         </div>
         <figure class="svg-illust">
-          <svg viewBox="0 0 640 300" role="img" aria-label="다르다 PDC 시리즈 배터리 충전기 구성 그림">
+          <svg viewBox="0 0 660 300" role="img" aria-label="다르다 PDC 시리즈 배터리 충전기 구성 그림">
             <defs>
               <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0%" stop-color="#25384f" />
                 <stop offset="100%" stop-color="#16263a" />
               </linearGradient>
-              <linearGradient id="led" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#34d399" />
-                <stop offset="100%" stop-color="#059669" />
-              </linearGradient>
             </defs>
-            <rect x="0" y="0" width="640" height="300" fill="none" />
-            <rect x="196" y="62" width="248" height="150" rx="14" fill="url(#body)" stroke="#3b5573" stroke-width="2" />
-            <rect x="216" y="82" width="118" height="52" rx="6" fill="#0b111a" stroke="#3b5573" stroke-width="1.5" />
-            <text x="275" y="115" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="19" fill="#34d399">12V 10A</text>
-            <circle cx="356" cy="96" r="6" fill="url(#led)" />
-            <circle cx="356" cy="118" r="6" fill="#f59e0b" opacity="0.85" />
-            <rect x="216" y="150" width="60" height="30" rx="6" fill="#cbd5e1" />
-            <rect x="292" y="150" width="60" height="30" rx="6" fill="#ef4444" />
-            <rect x="368" y="150" width="56" height="30" rx="6" fill="#0b111a" stroke="#3b5573" stroke-width="1.5" />
-            <text x="396" y="170" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#94a3b8">FAN</text>
-            <path d="M216 150 L188 150 L188 236" stroke="#cbd5e1" stroke-width="7" fill="none" stroke-linecap="round" />
-            <path d="M292 150 L264 150 L264 236" stroke="#ef4444" stroke-width="7" fill="none" stroke-linecap="round" />
-            <rect x="150" y="236" width="76" height="34" rx="8" fill="#1e3a5f" stroke="#3b5573" stroke-width="1.5" />
-            <text x="188" y="258" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#cbd5e1">AC 220V</text>
-            <rect x="252" y="236" width="76" height="34" rx="8" fill="#3f1d1d" stroke="#7f1d1d" stroke-width="1.5" />
-            <text x="290" y="258" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#fca5a5">+</text>
-            <circle cx="452" cy="137" r="30" fill="#1e3a5f" stroke="#3b5573" stroke-width="1.5" />
-            <circle cx="452" cy="137" r="15" fill="#0b111a" />
-            <text x="452" y="143" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" fill="#fde68a">A</text>
-            <text x="320" y="40" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="15" fill="#94a3b8">AC 200~240V 입력 · DC 12V / 24V 자동 충전</text>
+            <text x="330" y="34" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="14" fill="#94a3b8">AC 200~240V 입력 · DC 12V / 24V 자동 충전</text>
+
+            <!-- AC 입력 -->
+            <rect x="20" y="122" width="50" height="38" rx="9" fill="#1e3a5f" stroke="#3b5573" stroke-width="2" />
+            <circle cx="36" cy="141" r="3.5" fill="#cbd5e1" />
+            <circle cx="54" cy="141" r="3.5" fill="#cbd5e1" />
+            <path d="M70 141 H88" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round" />
+            <text x="45" y="184" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#94a3b8">AC 220V</text>
+
+            <!-- 충전기 본체 -->
+            <rect x="88" y="70" width="200" height="140" rx="14" fill="url(#body)" stroke="#3b5573" stroke-width="2" />
+            <rect x="106" y="88" width="106" height="44" rx="6" fill="#0b111a" stroke="#3b5573" stroke-width="1.5" />
+            <text x="159" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="18" fill="#34d399">12V 10A</text>
+            <circle cx="250" cy="98" r="5" fill="#34d399" />
+            <circle cx="250" cy="120" r="5" fill="#f59e0b" />
+            <rect x="228" y="140" width="46" height="34" rx="6" fill="#0b111a" stroke="#3b5573" stroke-width="1.5" />
+            <text x="251" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#94a3b8">FAN</text>
+            <rect x="150" y="150" width="60" height="26" rx="5" fill="#1e3a5f" stroke="#3b5573" stroke-width="1.2" />
+            <text x="180" y="167" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="10" fill="#cbd5e1">PDC</text>
+
+            <!-- 출력 단자 -->
+            <rect x="282" y="96" width="13" height="28" rx="3" fill="#ef4444" />
+            <rect x="282" y="142" width="13" height="28" rx="3" fill="#334155" stroke="#64748b" stroke-width="1.2" />
+
+            <!-- 케이블 -->
+            <path d="M295 110 H402" stroke="#ef4444" stroke-width="5" stroke-linecap="round" />
+            <path d="M295 156 H402" stroke="#64748b" stroke-width="5" stroke-linecap="round" />
+
+            <!-- 배터리 -->
+            <rect x="402" y="104" width="14" height="14" rx="3" fill="#ef4444" />
+            <rect x="402" y="150" width="14" height="14" rx="3" fill="#334155" stroke="#64748b" stroke-width="1.2" />
+            <rect x="414" y="80" width="180" height="120" rx="10" fill="#16263a" stroke="#3b5573" stroke-width="2" />
+            <rect x="432" y="100" width="144" height="10" rx="5" fill="#1e3a5f" />
+            <text x="504" y="146" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="15" fill="#cbd5e1">배터리</text>
+            <text x="504" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#94a3b8">12V / 24V</text>
+            <text x="330" y="248" text-anchor="middle" font-family="Pretendard, sans-serif" font-size="12" fill="#64748b">배터리 전압에 맞는 모델 선택 · 충전 전류 8A~100A</text>
           </svg>
           <figcaption>PDC 시리즈 구성 개념도 · 실제 제품 외관은 모델에 따라 다릅니다</figcaption>
         </figure>
