@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>트랜스퍼 스위치 · 배전반 자재 | 자동(ATS)·수동(MTS) 절체 스위치, 배선용 차단기 | 부광도란스</title>
   <link rel="canonical" href="https://zippo12255-eom.github.io/bukwang-dorance/switch.html" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
   <meta property="og:url" content="https://zippo12255-eom.github.io/bukwang-dorance/switch.html" />
   <meta property="og:image" content="https://zippo12255-eom.github.io/bukwang-dorance/prod-10kva-ext.jpg" />
   <meta property="og:image:alt" content="트랜스퍼 스위치 · 배전반 자재 | 부광도란스" />
@@ -279,14 +281,23 @@
     }
 
     .brand-mark {
-      width: 34px;
-      height: 34px;
+      width: 40px;
+      height: 40px;
       border-radius: 10px;
-      background: var(--navy);
-      color: #fff;
+      background: #fff;
+      border: 1px solid var(--border);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
       display: grid;
       place-items: center;
       flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .brand-mark img {
+      width: 34px;
+      height: 34px;
+      display: block;
+      object-fit: contain;
     }
 
     .brand-name {
@@ -1256,10 +1267,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a class="brand" href="./">
-          <div class="brand-mark" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
-            </svg>
+          <div class="brand-mark">
+            <img src="logo-bk.png" alt="부광도란스 BK 로고" width="34" height="34" />
           </div>
         <div>
           <div class="brand-name">부광도란스</div>
