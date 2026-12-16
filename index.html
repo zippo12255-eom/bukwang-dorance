@@ -238,10 +238,26 @@
       .nav-link {
         font-size: 0.78rem;
         padding: 6px 8px;
+        white-space: nowrap;
       }
 
       .nav-cta {
         padding: 6px 9px;
+      }
+
+      .nav-store {
+        padding: 6px 9px;
+      }
+
+      .nav-links {
+        min-width: 0;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+      }
+
+      .nav-links::-webkit-scrollbar {
+        display: none;
       }
     }
 
