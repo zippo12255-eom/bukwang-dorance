@@ -924,6 +924,76 @@
       color: var(--muted);
     }
 
+    /* ---------- 매장 전경 갤러리 ---------- */
+    .store-lead {
+      margin: -6px 0 14px;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      word-break: keep-all;
+    }
+
+    /* 세로 3:4 매장 사진 원본 비율 그대로(3/4 프레임 + cover) 잘림 없이 표시.
+       휴대폰에서는 옆으로 넘기는 스트립, 720px 이상에서는 3열 그리드. */
+    .store-gallery {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: 78%;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-left: 16px;
+      margin: 0 -16px;
+      padding: 2px 16px 8px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .store-gallery::-webkit-scrollbar {
+      display: none;
+    }
+
+    .store-photo {
+      scroll-snap-align: start;
+      min-width: 0;
+      margin: 0;
+    }
+
+    .store-frame {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .store-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .store-photo figcaption {
+      margin-top: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+      line-height: 1.4;
+      word-break: keep-all;
+    }
+
+    .store-swipe {
+      margin-top: 2px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
     @media (min-width: 720px) {
       .brand-sub {
         display: inline;
@@ -952,6 +1022,20 @@
 
       .contact-actions {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .store-gallery {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-auto-columns: auto;
+        gap: 14px;
+        overflow-x: visible;
+        margin: 0;
+        padding: 0;
+      }
+
+      .store-swipe {
+        display: none;
       }
     }
   </style>
@@ -1162,6 +1246,39 @@
             <a class="detail-link" href="switch.html">스위치 상세 페이지 →</a>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="store">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Our Store</div>
+            <h2 class="section-title">매장 전경</h2>
+          </div>
+        </div>
+        <p class="store-lead">대구 유통단지 전기재료관 라동 114호, 부광도란스 매장입니다. 매장 앞과 안에 실제 취급 중인 변압기와 부품, 재고가 진열되어 있습니다.</p>
+        <div class="store-gallery" aria-label="부광도란스 매장 사진 3장">
+          <figure class="store-photo">
+            <div class="store-frame">
+              <img src="store-exterior.jpg" alt="부광도란스 매장 외관 — 노란 벽면과 파란 부광도란스 간판, 매장 앞 변압기" width="1200" height="1600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption>매장 외관</figcaption>
+          </figure>
+          <figure class="store-photo">
+            <div class="store-frame">
+              <img src="store-interior1.jpg" alt="부광도란스 매장 내부 — 선반에 진열된 변압기와 전기 부품" width="1200" height="1600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption>매장 내부 · 변압기 및 부품 진열</figcaption>
+          </figure>
+          <figure class="store-photo">
+            <div class="store-frame">
+              <img src="store-interior2.jpg" alt="부광도란스 매장 내부 — 30kVA 대용량 트랜스와 다르다 인버터 재고" width="1200" height="1600" loading="lazy" decoding="async" />
+            </div>
+            <figcaption>매장 내부 · 대용량 트랜스·다르다 인버터 재고</figcaption>
+          </figure>
+        </div>
+        <p class="store-swipe">옆으로 넘겨 보세요 →</p>
       </div>
     </section>
 
