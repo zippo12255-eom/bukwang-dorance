@@ -6,6 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>부광도란스 | 다운 트랜스·트랜스퍼 스위치·다르다 순수정현파 인버터 (대구 북구 유통단지)</title>
   <link rel="canonical" href="https://zippo12255-eom.github.io/bukwang-dorance/" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
   <meta property="og:url" content="https://zippo12255-eom.github.io/bukwang-dorance/" />
   <meta property="og:image" content="https://zippo12255-eom.github.io/bukwang-dorance/prod-100kva-ext.jpg" />
   <meta property="og:image:width" content="1086" />
@@ -37,7 +39,7 @@
         "name": "부광도란스",
         "url": "https://zippo12255-eom.github.io/bukwang-dorance/",
         "image": "https://zippo12255-eom.github.io/bukwang-dorance/prod-100kva-ext.jpg",
-        "logo": "https://zippo12255-eom.github.io/bukwang-dorance/prod-100kva-ext.jpg",
+        "logo": "https://zippo12255-eom.github.io/bukwang-dorance/logo-bk.png",
         "foundingDate": "1980",
         "alternateName": ["BUKWANG DORANCE", "BUKWANG DORANCE CO."],
         "description": "대구광역시 북구 유통단지로 38, 라동 114호(산격동, 전기재료관)에 있는 전기·전력 변환장치 전문 업체. 단상·삼상 다운 트랜스(10kVA·100kVA 등 함체형·오픈형, 단권형 건식 10kVA 380V→220V)와 3상 복권 유입식 변압기(150kVA·500kVA), 트랜스퍼 스위치 시스템을 취급하고, 피앤케이하이테크 다르다(DARDA) 순수정현파 인버터·배터리 충전기 공식 대리점으로 제품을 공급합니다. 1980년 창업, 2015년 선대 폐업 후 현 대표가 대표 명의를 바꿔 개업해 지금까지 이어 오고 있습니다.",
@@ -361,14 +363,23 @@
     }
 
     .brand-mark {
-      width: 34px;
-      height: 34px;
+      width: 40px;
+      height: 40px;
       border-radius: 10px;
-      background: var(--navy);
-      color: #fff;
+      background: #fff;
+      border: 1px solid var(--border);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
       display: grid;
       place-items: center;
       flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .brand-mark img {
+      width: 34px;
+      height: 34px;
+      display: block;
+      object-fit: contain;
     }
 
     .brand-name {
@@ -1052,10 +1063,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="brand">
-        <div class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
-          </svg>
+        <div class="brand-mark">
+          <img src="logo-bk.png" alt="부광도란스 BK 로고" width="34" height="34" />
         </div>
         <div>
           <div class="brand-name">부광도란스</div>
