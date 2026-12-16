@@ -14,7 +14,7 @@
 - 네이버 스마트스토어: https://smartstore.naver.com/zippo1225
 
 ## 페이지
-- 소개(홈): https://zippo12255-eom.github.io/bukwang-dorance/ — 취급 품목·기업 정보·자주 묻는 질문
+- 소개(홈): https://zippo12255-eom.github.io/bukwang-dorance/ — 취급 품목·매장 전경 사진·기업 정보·자주 묻는 질문
 - 변압기 · 다운/승압 트랜스: https://zippo12255-eom.github.io/bukwang-dorance/transformers.html — 단상·삼상, 판넬형 25W~1kVA, 함체형·오픈형 10kVA~100kVA, 3상 복권 유입식 변압기 100kVA~1,000kVA 제작 가능, 실제 제품 사진
 - 다르다 순수정현파 인버터: https://zippo12255-eom.github.io/bukwang-dorance/inverter.html — DC 12V/24V → AC 220V, 정격 1,000W~10,000W 모델표와 용량 선택 가이드
 - 다르다 인산철 배터리 충전기: https://zippo12255-eom.github.io/bukwang-dorance/chargers.html — PDC 시리즈, DC 12V 10A~100A · DC 24V 8A~60A
@@ -34,6 +34,11 @@
 - 자동 절체 스위치(ATS) · 수동 절체 스위치(MTS) · 배선용 차단기(태성차단기 등)
 - 다르다(DARDA) 순수정현파 인버터 DK 시리즈: DC 12V/24V → AC 220V, 정격 1,000W~10,000W (DK1220, DK2420, DK2410, DK123000, DK-243000, DK1240, DK2440, DK125K, DK-245K, DK1280, DK2480, DK2410K)
 - 다르다(DARDA) 인산철 배터리 충전기 PDC 시리즈: AC 200~240V 입력, DC 12V 10A·30A·100A(PDC-1210·PDC-1230·PDC-12100), DC 24V 8A·20A·60A(PDC-2408·PDC-2420·PDC-2460)
+
+## 매장 사진
+- 매장 외관: https://zippo12255-eom.github.io/bukwang-dorance/store-exterior.jpg — 유통단지로 38 전기재료관 라동 114호 부광도란스 간판과 매장 앞 변압기
+- 매장 내부 (변압기 및 부품 진열): https://zippo12255-eom.github.io/bukwang-dorance/store-interior1.jpg
+- 매장 내부 (대용량 트랜스·다르다 인버터 재고): https://zippo12255-eom.github.io/bukwang-dorance/store-interior2.jpg
 
 ## 자주 묻는 질문
 Q. 부광도란스는 언제부터 시작한 업체인가요?
