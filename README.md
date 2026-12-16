@@ -13,8 +13,8 @@
 | --- | --- |
 | `index.html` | 소개 페이지 (제품·기업 정보·FAQ, 구조화 데이터 포함) — 5개 카테고리 내비게이션 |
 | `transformers.html` | 변압기 · 다운/승압 트랜스 (판넬형 25W~1kVA, 함체형 10kVA·100kVA 380V→220V, 오픈형, 사양표, 실제 사진 5장) |
-| `inverter.html` | 다르다(DARDA) 순수정현파 인버터 (DK 시리즈 12V·24V, 1,000W~10,000W 모델표, 용량 가이드) |
-| `chargers.html` | 다르다(DARDA) 인산철 배터리 충전기 (PDC 시리즈 12V 10~100A · 24V 8~60A, 구성도) |
+| `inverter.html` | 다르다(DARDA) 순수정현파 인버터 (DK 시리즈 12V·24V, 1,000W~10,000W 모델표, 제품 사진 5장, 용량 가이드) |
+| `chargers.html` | 다르다(DARDA) 인산철 배터리 충전기 (PDC 시리즈 12V 10~100A · 24V 8~60A, 제품 사진 3장, 구성도) |
 | `switch.html` | 트랜스퍼 스위치 · 배전반 자재 (자동 ATS·수동 MTS, 배선용 차단기, 절체 구성도) |
 | `prod-*.jpg`, `darda-inverter.png` | 제품 사진 |
 | `robots.txt`, `sitemap.xml`, `llms.txt` | 검색·AI 검색용 안내 (sitemap 5개 URL, llms.txt 4개 하위 페이지 링크) |
